@@ -101,8 +101,8 @@ echo
 
 kubectl neat <<< $(kubectl create ns argocd --dry-run=client -o yaml) | kubectl apply -f -
 
-cp ../../../../Estudos-Certbot/docker-compose/letsencrypt/prgs-corp.xyz/fullchain1.pem certs/tls.crt
-cp ../../../../Estudos-Certbot/docker-compose/letsencrypt/prgs-corp.xyz/privkey1.pem certs/tls.key
+cp ../../../../../Estudos/Estudos-Certbot/docker-compose/letsencrypt/prgs-corp.xyz/fullchain1.pem certs/tls.crt
+cp ../../../../../Estudos/Estudos-Certbot/docker-compose/letsencrypt/prgs-corp.xyz/privkey1.pem certs/tls.key
 
 kubectl create secret tls argocd-tls \
   --cert=certs/tls.crt \
